@@ -119,7 +119,7 @@ const products = [
       ro: "Bere blondă nefiltrată, cu prospețime fină și textură ușor tulbure.",
       uk: "Світле нефільтроване пшеничне пиво з м'якою свіжістю і легкою мутністю.",
     },
-    price: "22",
+    price: "23",
     art: { kind: "beer", image: "assets/products/beer-light.jpg", liquid: "#f6d776", foam: "#fff9df", accent: "#f0c450", label: "WB" },
   },
   {
@@ -131,7 +131,7 @@ const products = [
       ro: "Bere neagră filtrată, cu note de pâine, caramel și corp malțat plin.",
       uk: "Темне фільтроване пиво з хлібною глибиною, карамеллю і щільним солодовим тілом.",
     },
-    price: "22",
+    price: "23",
     art: { kind: "beer", image: "assets/products/beer-dark.jpg", liquid: "#5a2a16", foam: "#f4dfbd", accent: "#8a4b23", label: "DN" },
   },
   {
@@ -143,7 +143,7 @@ const products = [
       ro: "Lager blond filtrat, curat, cu bază de cereale și final răcoritor.",
       uk: "Світлий фільтрований лагер з чистим смаком, зерновою основою і освіжаючим фінішем.",
     },
-    price: "22",
+    price: "23",
     art: { kind: "beer", image: "assets/products/beer-lager.jpg", liquid: "#e8aa22", foam: "#fff2c8", accent: "#d7a11e", label: "WL" },
   },
   {
@@ -155,7 +155,7 @@ const products = [
       ro: "Stout negru filtrat, cremos, cu dulceață fină și note ușoare de cafea.",
       uk: "Темний фільтрований молочний стаут з кремовою текстурою і м'якою кавовою солодкістю.",
     },
-    price: "24",
+    price: "25",
     art: { kind: "beer", image: "assets/products/beer-stout.jpg", liquid: "#2c1710", foam: "#f8ead1", accent: "#a56a34", label: "MS" },
   },
   {
@@ -167,7 +167,7 @@ const products = [
       ro: "Bere blondă nefiltrată, cu gust moale de malț și aromă proaspătă.",
       uk: "Світле нефільтроване пиво з м'яким солодовим смаком і свіжим ароматом.",
     },
-    price: "23",
+    price: "24",
     art: { kind: "beer", image: "assets/products/beer-light.jpg", liquid: "#f0b833", foam: "#fff6d8", accent: "#e2a525", label: "SB" },
   },
   {
@@ -179,7 +179,7 @@ const products = [
       ro: "Lager austriac cu profil malțat plin, aromă curată și gust expresiv.",
       uk: "Австрійський лагер з щільним солодовим профілем, чистим ароматом і виразним смаком.",
     },
-    price: "32",
+    price: "33",
     art: { kind: "beer", image: "assets/products/beer-lager.jpg", liquid: "#d49325", foam: "#fff1c7", accent: "#497b82", label: "AR" },
   },
   {
@@ -191,7 +191,7 @@ const products = [
       ro: "Bere blondă filtrată cu miere, aromă caldă și postgust rotund.",
       uk: "Світле фільтроване пиво з медовою м'якістю, теплим ароматом і округлим післясмаком.",
     },
-    price: "22",
+    price: "23",
     art: { kind: "beer", image: "assets/products/beer-lager.jpg", liquid: "#efb13a", foam: "#fff4cb", accent: "#e0a300", label: "UM" },
   },
   {
@@ -203,7 +203,7 @@ const products = [
       ro: "Bere blondă filtrată de tip vienez, cu nuanță ambrată și malț fin.",
       uk: "Світле фільтроване пиво віденського типу з бурштиновим відтінком і м'яким солодом.",
     },
-    price: "22",
+    price: "23",
     art: { kind: "beer", image: "assets/products/beer-lager.jpg", liquid: "#c87423", foam: "#fff0c6", accent: "#a85b1d", label: "VU" },
   },
   {
@@ -282,18 +282,30 @@ const products = [
     category: "wine",
     group: { ru: "Vin aromat", ro: "Vin aromat", uk: "Vin aromat" },
     name: {
-      ru: "Гранат, ананас, черника, клубника, персик",
-      ro: "Granat, ananas, afine, căpșună, piersică",
-      uk: "Гранат, ананас, чорниця, полуниця, персик",
+      ru: "Ananas, Căpșună, Piersică, Coacăză, Rodie, Cabernet Sauvignon, Sauvignon Chardonnay",
+      ro: "Ananas, căpșună, piersică, coacăză, rodie, Cabernet Sauvignon, Sauvignon Chardonnay",
+      uk: "Ananas, Căpșună, Piersică, Coacăză, Rodie, Cabernet Sauvignon, Sauvignon Chardonnay",
     },
     description: {
-      ru: "Ароматное фруктовое вино на розлив: гранат, ананас, черника, клубника и персик.",
-      ro: "Vin aromat la draft: granat, ananas, afine, căpșună și piersică.",
-      uk: "Ароматне фруктове вино на розлив: гранат, ананас, чорниця, полуниця і персик.",
+      ru: "Ароматное вино на розлив: фруктовые вкусы по 32/33 lei и винные позиции по 28 lei.",
+      ro: "Vin aromat la draft: gusturi fructate la 32/33 lei și poziții vinicole la 28 lei.",
+      uk: "Ароматне вино на розлив: фруктові смаки по 32/33 lei і винні позиції по 28 lei.",
     },
-    price: "30",
+    price: "32/33/28",
     wide: true,
     art: { kind: "fruit", image: "assets/products/wine-fruit-single.jpg", liquid: "#d9355f", accent: "#f3bc22", label: "6" },
+  },
+  {
+    category: "wine",
+    group: { ru: "Prosecco", ro: "Prosecco", uk: "Prosecco" },
+    name: { ru: "Prosecco Frizzante", ro: "Prosecco Frizzante", uk: "Prosecco Frizzante" },
+    description: {
+      ru: "Итальянское frizzante на розлив. Бокал 150 ml - 13 lei.",
+      ro: "Frizzante italian la draft. Pahar 150 ml - 13 lei.",
+      uk: "Італійське frizzante на розлив. Келих 150 ml - 13 lei.",
+    },
+    price: "42",
+    art: { kind: "wine", image: "assets/products/cocktail-extra-dry.jpg", liquid: "#f7d96d", accent: "#f2bd30", label: "PF" },
   },
   {
     category: "soft",
@@ -316,7 +328,7 @@ const products = [
       ro: "Limonadă clasică, cu prospețime de lămâie, dulceață ușoară și perlare curată.",
       uk: "Класичний лимонад з лимонною свіжістю, легкою солодкістю і чистою газацією.",
     },
-    price: "22",
+    price: "23",
     art: { kind: "soft", image: "assets/products/lemonade.jpg", liquid: "#f6cf52", accent: "#5fb96f", label: "LM" },
   },
   {
