@@ -2,9 +2,9 @@ const translations = {
   ru: {
     navCatalog: "Каталог",
     navContacts: "Контакты",
-    heroEyebrow: "Разливное пиво и напитки",
+    heroEyebrow: "Разливное пиво, напитки и снеки",
     heroCopy:
-      "Draft & Go - магазин разливного пива, spritz-коктейлей, винных напитков, кваса и лимонада. Все цены указаны за 1 литр в леях.",
+      "Draft & Go - магазин разливного пива, spritz-коктейлей, напитков, сушёной рыбы и рыбных снеков. Цены на напитки указаны за 1 литр в леях.",
     heroCatalog: "Смотреть каталог",
     heroMap: "Открыть карту",
     badgeLine1: "Пиво на розлив",
@@ -12,15 +12,16 @@ const translations = {
     statBeer: "сортов пива",
     statCocktails: "коктейлей на розлив",
     statSoft: "безалкогольных напитка",
-    statPrice: "цена за литр",
+    statFish: "рыбных закусок",
     catalogEyebrow: "Каталог",
     catalogTitle: "Ассортимент Draft & Go",
-    catalogNote: "Карточки с описанием, изображением и актуальной ценой за 1 литр.",
+    catalogNote: "Напитки и рыбные закуски с фотографиями и описанием.",
     filterAll: "Все",
     filterBeer: "Пиво",
     filterSpritz: "Коктейли",
     filterWine: "Вино",
     filterSoft: "Без алкоголя",
+    filterFish: "Рыба и снеки",
     visitEyebrow: "Магазин",
     visitCopy:
       "Адрес и маршрут доступны на Google Maps. Для связи используйте телефон, WhatsApp или Telegram.",
@@ -34,13 +35,14 @@ const translations = {
     sectionSpritz: "Коктейли",
     sectionWine: "Вино",
     sectionSoft: "Безалкогольные напитки",
+    sectionFish: "Рыба и снеки",
   },
   ro: {
     navCatalog: "Catalog",
     navContacts: "Contacte",
-    heroEyebrow: "Bere si bauturi la draft",
+    heroEyebrow: "Bere, băuturi și gustări",
     heroCopy:
-      "Draft & Go - magazin cu bere la draft, cocktailuri spritz, bauturi vinicole, kvas si limonada. Toate preturile sunt pentru 1 litru, in lei.",
+      "Draft & Go - magazin cu bere la draft, cocktailuri spritz, băuturi, pește uscat și gustări din pește. Prețurile băuturilor sunt pentru 1 litru, în lei.",
     heroCatalog: "Vezi catalogul",
     heroMap: "Deschide harta",
     badgeLine1: "Bere la draft",
@@ -48,15 +50,16 @@ const translations = {
     statBeer: "sortimente de bere",
     statCocktails: "cocktailuri la draft",
     statSoft: "bauturi fara alcool",
-    statPrice: "pret pe litru",
+    statFish: "gustări din pește",
     catalogEyebrow: "Catalog",
     catalogTitle: "Sortiment Draft & Go",
-    catalogNote: "Carduri cu descriere, imagine si pret actual pentru 1 litru.",
+    catalogNote: "Băuturi și gustări din pește, cu fotografii și descrieri.",
     filterAll: "Toate",
     filterBeer: "Bere",
     filterSpritz: "Cocktailuri",
     filterWine: "Vin",
     filterSoft: "Fara alcool",
+    filterFish: "Pește și gustări",
     visitEyebrow: "Magazin",
     visitCopy:
       "Adresa si traseul sunt disponibile pe Google Maps. Pentru contact folositi telefonul, WhatsApp sau Telegram.",
@@ -70,13 +73,14 @@ const translations = {
     sectionSpritz: "Cocktailuri",
     sectionWine: "Vin",
     sectionSoft: "Băuturi fără alcool",
+    sectionFish: "Pește și gustări",
   },
   uk: {
     navCatalog: "Каталог",
     navContacts: "Контакти",
-    heroEyebrow: "Розливне пиво та напої",
+    heroEyebrow: "Розливне пиво, напої та снеки",
     heroCopy:
-      "Draft & Go - магазин розливного пива, spritz-коктейлів, винних напоїв, квасу та лимонаду. Усі ціни вказані за 1 літр у леях.",
+      "Draft & Go - магазин розливного пива, spritz-коктейлів, напоїв, сушеної риби та рибних снеків. Ціни на напої вказані за 1 літр у леях.",
     heroCatalog: "Дивитися каталог",
     heroMap: "Відкрити мапу",
     badgeLine1: "Пиво на розлив",
@@ -84,15 +88,16 @@ const translations = {
     statBeer: "сортів пива",
     statCocktails: "коктейлів на розлив",
     statSoft: "безалкогольні напої",
-    statPrice: "ціна за літр",
+    statFish: "рибних закусок",
     catalogEyebrow: "Каталог",
     catalogTitle: "Асортимент Draft & Go",
-    catalogNote: "Картки з описом, зображенням і актуальною ціною за 1 літр.",
+    catalogNote: "Напої та рибні закуски з фотографіями й описом.",
     filterAll: "Усе",
     filterBeer: "Пиво",
     filterSpritz: "Коктейлі",
     filterWine: "Вино",
     filterSoft: "Без алкоголю",
+    filterFish: "Риба та снеки",
     visitEyebrow: "Магазин",
     visitCopy:
       "Адреса і маршрут доступні на Google Maps. Для зв'язку використовуйте телефон, WhatsApp або Telegram.",
@@ -106,6 +111,7 @@ const translations = {
     sectionSpritz: "Коктейлі",
     sectionWine: "Вино",
     sectionSoft: "Безалкогольні напої",
+    sectionFish: "Риба та снеки",
   },
 };
 
@@ -332,28 +338,81 @@ const products = [
     art: { kind: "soft", image: "assets/products/lemonade.jpg", liquid: "#f6cf52", accent: "#5fb96f", label: "LM" },
   },
   {
-    category: "soft",
-    group: { ru: "Slush", ro: "Slush", uk: "Slush" },
-    name: { ru: "Slush Căpșună", ro: "Slush Căpșună", uk: "Slush Căpșună" },
+    category: "fish",
+    group: { ru: "Сушёная рыба", ro: "Pește uscat", uk: "Сушена риба" },
+    name: { ru: "Тарань", ro: "Tarancă uscată", uk: "Тарань" },
     description: {
-      ru: "Ледяной клубничный slush с ярким ягодным вкусом для жаркой погоды.",
-      ro: "Slush rece de căpșună, cu gust intens de fructe roșii pentru zile calde.",
-      uk: "Крижаний полуничний slush з яскравим ягідним смаком для спекотної погоди.",
+      ru: "Крупная сушёная рыба с плотной текстурой и насыщенным солёным вкусом.",
+      ro: "Pește uscat de talie mare, cu textură fermă și gust sărat intens.",
+      uk: "Велика сушена риба зі щільною текстурою та насиченим солоним смаком.",
     },
-    price: "17",
-    art: { kind: "soft", image: "assets/products/slush-strawberry.jpg", liquid: "#e93d36", accent: "#ff6b6b", label: "SL" },
+    art: { kind: "fish", image: "assets/products/fish-taran.jpg", label: "TR" },
   },
   {
-    category: "soft",
-    group: { ru: "Slush", ro: "Slush", uk: "Slush" },
-    name: { ru: "Slush Mojito", ro: "Slush Mojito", uk: "Slush Mojito" },
+    category: "fish",
+    group: { ru: "Сушёная рыба", ro: "Pește uscat", uk: "Сушена риба" },
+    name: { ru: "Вобла", ro: "Voblă uscată", uk: "Вобла" },
     description: {
-      ru: "Освежающий slush mojito с лаймом, мятой и прохладным цитрусовым вкусом.",
-      ro: "Slush mojito răcoritor, cu lime, mentă și gust citric rece.",
-      uk: "Освіжаючий slush mojito з лаймом, м'ятою і прохолодним цитрусовим смаком.",
+      ru: "Сушёная рыба среднего размера с выраженным вкусом и упругой мякотью.",
+      ro: "Pește uscat de mărime medie, cu gust pronunțat și carne fermă.",
+      uk: "Сушена риба середнього розміру з виразним смаком і пружною м'якоттю.",
     },
-    price: "15",
-    art: { kind: "soft", image: "assets/products/slush-mojito.jpg", liquid: "#9fd84d", accent: "#5fb96f", label: "MJ" },
+    art: { kind: "fish", image: "assets/products/fish-vobla.jpg", label: "VB" },
+  },
+  {
+    category: "fish",
+    group: { ru: "Сушёная рыба", ro: "Pește uscat", uk: "Сушена риба" },
+    name: { ru: "Плотва", ro: "Babușcă uscată", uk: "Плітка" },
+    description: {
+      ru: "Небольшая сушёная рыба с мягкой солёностью и аккуратной плотной текстурой.",
+      ro: "Pește uscat de talie mică, moderat sărat, cu textură compactă.",
+      uk: "Невелика сушена риба з м'якою солоністю та щільною текстурою.",
+    },
+    art: { kind: "fish", image: "assets/products/fish-roach.jpg", label: "PL" },
+  },
+  {
+    category: "fish",
+    group: { ru: "Рыбные снеки", ro: "Gustări din pește", uk: "Рибні снеки" },
+    name: { ru: "Солёная стружка тунца", ro: "Fâșii de ton sărate", uk: "Солона стружка тунця" },
+    description: {
+      ru: "Сушёные полоски тунца с чистым солёным вкусом и плотной текстурой.",
+      ro: "Fâșii uscate de ton, cu gust sărat curat și textură fermă.",
+      uk: "Сушені смужки тунця з чистим солоним смаком і щільною текстурою.",
+    },
+    art: { kind: "fish", image: "assets/products/fish-tuna-salted.jpg", label: "TS" },
+  },
+  {
+    category: "fish",
+    group: { ru: "Рыбные снеки", ro: "Gustări din pește", uk: "Рибні снеки" },
+    name: { ru: "Острая стружка тунца", ro: "Fâșii picante de ton", uk: "Гостра стружка тунця" },
+    description: {
+      ru: "Тонкие сушёные полоски тунца с выраженной остротой и пряным послевкусием.",
+      ro: "Fâșii subțiri de ton uscat, cu gust picant și final condimentat.",
+      uk: "Тонкі сушені смужки тунця з виразною гостротою та пряним післясмаком.",
+    },
+    art: { kind: "fish", image: "assets/products/fish-tuna-spicy.jpg", label: "TP" },
+  },
+  {
+    category: "fish",
+    group: { ru: "Морепродукты", ro: "Fructe de mare", uk: "Морепродукти" },
+    name: { ru: "Сушёные кольца кальмара", ro: "Inele de calamar uscate", uk: "Сушені кільця кальмара" },
+    description: {
+      ru: "Мягкие сушёные полоски и кольца кальмара с деликатным морским вкусом.",
+      ro: "Fâșii și inele moi de calamar uscat, cu gust marin delicat.",
+      uk: "М'які сушені смужки та кільця кальмара з делікатним морським смаком.",
+    },
+    art: { kind: "fish", image: "assets/products/fish-squid-rings.jpg", label: "SQ" },
+  },
+  {
+    category: "fish",
+    group: { ru: "Рыбные снеки", ro: "Gustări din pește", uk: "Рибні снеки" },
+    name: { ru: "Солёная треска", ro: "Cod sărat", uk: "Солона тріска" },
+    description: {
+      ru: "Сушёные кусочки трески с волокнистой текстурой и насыщенным солёным вкусом.",
+      ro: "Bucăți de cod uscat, cu textură fibroasă și gust sărat intens.",
+      uk: "Сушені шматочки тріски з волокнистою текстурою та насиченим солоним смаком.",
+    },
+    art: { kind: "fish", image: "assets/products/fish-cod-salted.jpg", label: "CD" },
   },
 ];
 
@@ -487,35 +546,6 @@ function productVisual(art) {
   }
 
   if (art.kind === "soft") {
-    const isSlush = label === "SL" || label === "MJ";
-
-    if (isSlush) {
-      return `
-        <svg viewBox="0 0 160 150" aria-hidden="true">
-          <defs>
-            <radialGradient id="${visualId}-bg" cx="35%" cy="24%" r="78%">
-              <stop offset="0" stop-color="#fff8d7"/>
-              <stop offset="1" stop-color="#e9d39c"/>
-            </radialGradient>
-            <linearGradient id="${visualId}-slush" x1="52" y1="44" x2="104" y2="120">
-              <stop offset="0" stop-color="#fff4b3"/>
-              <stop offset=".42" stop-color="${liquid}"/>
-              <stop offset="1" stop-color="${accent}"/>
-            </linearGradient>
-          </defs>
-          <circle cx="80" cy="75" r="68" fill="url(#${visualId}-bg)"/>
-          <ellipse cx="81" cy="128" rx="42" ry="8" fill="#17251d" opacity=".18"/>
-          <path d="M55 55h50l-9 69H64z" fill="rgba(255,255,255,.62)" stroke="#17251d" stroke-width="4" stroke-linejoin="round"/>
-          <path d="M62 66h36l-7 52H69z" fill="url(#${visualId}-slush)"/>
-          <path d="M55 56c4-17 16-27 30-25 12 1 21 11 23 25z" fill="url(#${visualId}-slush)" stroke="#17251d" stroke-width="4"/>
-          <path d="M68 46c10-5 20-5 30 1M63 73c10 4 22 4 35-2" stroke="#fff7db" stroke-width="3" opacity=".68"/>
-          <path d="M101 28l19 58" stroke="#17251d" stroke-width="4" stroke-linecap="round"/>
-          <path d="M72 69c-3 18-2 34 4 49" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".3"/>
-          <text x="80" y="105" text-anchor="middle" font-size="20" font-weight="950" fill="#17251d">${label}</text>
-        </svg>
-      `;
-    }
-
     return `
       <svg viewBox="0 0 160 150" aria-hidden="true">
         <defs>
@@ -609,9 +639,11 @@ function renderProducts() {
             <p>${escapeHtml(localized(product.description))}</p>
           </div>
         </div>
-        <div class="product-bottom">
-          <span class="price">${escapeHtml(product.price)}</span>
-        </div>
+        ${product.price ? `
+          <div class="product-bottom">
+            <span class="price">${escapeHtml(product.price)}</span>
+          </div>
+        ` : ""}
       `;
       productGrid.appendChild(card);
     });

@@ -841,6 +841,10 @@ img {
   background: #2f7e9b;
 }
 
+.product-card[data-category="fish"]::before {
+  background: #b67427;
+}
+
 .product-card h3 {
   margin: 7px 0 0;
   font-size: 23px;
@@ -1443,6 +1447,11 @@ img {
   box-shadow: 0 0 0 4px rgba(47, 126, 155, 0.12);
 }
 
+.catalog-divider-fish::before {
+  background: #b67427;
+  box-shadow: 0 0 0 4px rgba(182, 116, 39, 0.14);
+}
+
 .product-card {
   min-height: 292px;
 }
@@ -1474,6 +1483,25 @@ img {
 
 .product-visual img {
   transform: scale(1.02);
+}
+
+.product-card[data-category="fish"] {
+  min-height: 220px;
+  justify-content: flex-start;
+}
+
+.product-card[data-category="fish"] .product-top {
+  grid-template-columns: minmax(150px, 46%) minmax(0, 1fr);
+}
+
+.product-card[data-category="fish"] .product-visual {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.product-card[data-category="fish"] .product-visual img {
+  object-fit: cover;
+  transform: none;
 }
 
 .visit-row {
@@ -1525,6 +1553,10 @@ img {
     gap: 16px;
   }
 
+  .product-card[data-category="fish"] {
+    min-height: 0;
+  }
+
   .product-top {
     grid-template-columns: 132px minmax(0, 1fr);
   }
@@ -1545,5 +1577,9 @@ img {
 
   .product-visual {
     width: 112px;
+  }
+
+  .product-card[data-category="fish"] .product-top {
+    grid-template-columns: minmax(124px, 44%) minmax(0, 1fr);
   }
 }
