@@ -238,7 +238,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
+    group: { ru: "Коктейли Spritz", ro: "Cocktailuri Spritz", uk: "Коктейлі Spritz" },
     name: { ru: "Aperitivo Spritz", ro: "Aperitivo Spritz", uk: "Aperitivo Spritz" },
     description: {
       ru: "Оранжевый aperitivo с цитрусовой горчинкой, ярким ароматом и освежающей газацией.",
@@ -250,7 +250,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
+    group: { ru: "Коктейли Spritz", ro: "Cocktailuri Spritz", uk: "Коктейлі Spritz" },
     name: { ru: "Fragolino Spritz", ro: "Fragolino Spritz", uk: "Fragolino Spritz" },
     description: {
       ru: "Ягодный spritz с мягкой сладостью, фруктовым ароматом и легкой свежестью.",
@@ -262,7 +262,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
+    group: { ru: "Коктейли Spritz", ro: "Cocktailuri Spritz", uk: "Коктейлі Spritz" },
     name: { ru: "Vermouth Spritz", ro: "Vermouth Spritz", uk: "Vermouth Spritz" },
     description: {
       ru: "Ароматный spritz на вермуте с травяными нотами, сладостью и легкой пряностью.",
@@ -274,7 +274,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
+    group: { ru: "Коктейли Spritz", ro: "Cocktailuri Spritz", uk: "Коктейлі Spritz" },
     name: { ru: "Extra Dry", ro: "Extra Dry", uk: "Extra Dry" },
     description: {
       ru: "Сухой игристый коктейль с чистым вкусом, легкими пузырьками и свежим финишем.",
@@ -286,7 +286,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
+    group: { ru: "Коктейли Spritz", ro: "Cocktailuri Spritz", uk: "Коктейлі Spritz" },
     name: { ru: "Lavanda Spritz", ro: "Lavanda Spritz", uk: "Lavanda Spritz" },
     description: {
       ru: "Лавандовый spritz с цветочным ароматом, легкой сладостью и прохладным послевкусием.",
@@ -298,7 +298,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
+    group: { ru: "Коктейли Spritz", ro: "Cocktailuri Spritz", uk: "Коктейлі Spritz" },
     name: { ru: "Hugo Spritz", ro: "Hugo Spritz", uk: "Hugo Spritz" },
     description: {
       ru: "Свежий коктейль с легкой сладостью, травяным акцентом и чистой газированной основой.",
