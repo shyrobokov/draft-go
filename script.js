@@ -213,7 +213,6 @@ const products = [
     art: { kind: "beer", image: "assets/products/beer-lager.jpg", liquid: "#c87423", foam: "#fff0c6", accent: "#a85b1d", label: "VU" },
   },
   {
-  {
     category: "beer",
     group: { ru: "Пиво", ro: "Bere", uk: "Пиво" },
     name: { ru: "Bere din malț și grâu", ro: "Bere din malț și grâu", uk: "Bere din malț și grâu" },
@@ -237,6 +236,7 @@ const products = [
     price: "28",
     art: { kind: "beer", image: "assets/products/beer-light.jpg", liquid: "#d49325", foam: "#fff1c7", accent: "#497b82", label: "NE" },
   },
+  {
     category: "spritz",
     group: { ru: "Frugio Frizante", ro: "Frugio Frizante", uk: "Frugio Frizante" },
     name: { ru: "Aperitivo Spritz", ro: "Aperitivo Spritz", uk: "Aperitivo Spritz" },
