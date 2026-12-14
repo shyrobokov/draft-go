@@ -4,7 +4,7 @@ const translations = {
     navContacts: "Контакты",
     heroEyebrow: "Разливное пиво, напитки и снеки",
     heroCopy:
-      "Draft & Go - магазин разливного пива, spritz-коктейлей, напитков, сушёной рыбы и рыбных снеков. Цены на напитки указаны за 1 литр в леях.",
+      "Draft & Go - магазин разливного пива, коктейлей Spritz, напитков, сушёной рыбы и рыбных снеков. Цены на напитки указаны за 1 литр в леях.",
     heroCatalog: "Смотреть каталог",
     heroMap: "Открыть карту",
     badgeLine1: "Пиво на розлив",
@@ -42,7 +42,7 @@ const translations = {
     navContacts: "Contacte",
     heroEyebrow: "Bere, băuturi și gustări",
     heroCopy:
-      "Draft & Go - magazin cu bere la draft, cocktailuri spritz, băuturi, pește uscat și gustări din pește. Prețurile băuturilor sunt pentru 1 litru, în lei.",
+      "Draft & Go - magazin cu bere la draft, cocktailuri Spritz, băuturi, pește uscat și gustări din pește. Prețurile băuturilor sunt pentru 1 litru, în lei.",
     heroCatalog: "Vezi catalogul",
     heroMap: "Deschide harta",
     badgeLine1: "Bere la draft",
@@ -80,7 +80,7 @@ const translations = {
     navContacts: "Контакти",
     heroEyebrow: "Розливне пиво, напої та снеки",
     heroCopy:
-      "Draft & Go - магазин розливного пива, spritz-коктейлів, напоїв, сушеної риби та рибних снеків. Ціни на напої вказані за 1 літр у леях.",
+      "Draft & Go - магазин розливного пива, коктейлів Spritz, напоїв, сушеної риби та рибних снеків. Ціни на напої вказані за 1 літр у леях.",
     heroCatalog: "Дивитися каталог",
     heroMap: "Відкрити мапу",
     badgeLine1: "Пиво на розлив",
@@ -238,7 +238,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Frugio Frizante", ro: "Frugio Frizante", uk: "Frugio Frizante" },
+    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
     name: { ru: "Aperitivo Spritz", ro: "Aperitivo Spritz", uk: "Aperitivo Spritz" },
     description: {
       ru: "Оранжевый aperitivo с цитрусовой горчинкой, ярким ароматом и освежающей газацией.",
@@ -250,7 +250,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Frugio Frizante", ro: "Frugio Frizante", uk: "Frugio Frizante" },
+    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
     name: { ru: "Fragolino Spritz", ro: "Fragolino Spritz", uk: "Fragolino Spritz" },
     description: {
       ru: "Ягодный spritz с мягкой сладостью, фруктовым ароматом и легкой свежестью.",
@@ -262,7 +262,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Frugio Frizante", ro: "Frugio Frizante", uk: "Frugio Frizante" },
+    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
     name: { ru: "Vermouth Spritz", ro: "Vermouth Spritz", uk: "Vermouth Spritz" },
     description: {
       ru: "Ароматный spritz на вермуте с травяными нотами, сладостью и легкой пряностью.",
@@ -274,7 +274,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Frugio Frizante", ro: "Frugio Frizante", uk: "Frugio Frizante" },
+    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
     name: { ru: "Extra Dry", ro: "Extra Dry", uk: "Extra Dry" },
     description: {
       ru: "Сухой игристый коктейль с чистым вкусом, легкими пузырьками и свежим финишем.",
@@ -286,7 +286,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Frugio Frizante", ro: "Frugio Frizante", uk: "Frugio Frizante" },
+    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
     name: { ru: "Lavanda Spritz", ro: "Lavanda Spritz", uk: "Lavanda Spritz" },
     description: {
       ru: "Лавандовый spritz с цветочным ароматом, легкой сладостью и прохладным послевкусием.",
@@ -298,7 +298,7 @@ const products = [
   },
   {
     category: "spritz",
-    group: { ru: "Frugio Frizante", ro: "Frugio Frizante", uk: "Frugio Frizante" },
+    group: { ru: "Коктейль Spritz", ro: "Cocktail Spritz", uk: "Коктейль Spritz" },
     name: { ru: "Hugo Spritz", ro: "Hugo Spritz", uk: "Hugo Spritz" },
     description: {
       ru: "Свежий коктейль с легкой сладостью, травяным акцентом и чистой газированной основой.",
